@@ -1,0 +1,5 @@
+4 row(s): 4 error(s), 0 warning(s)
+  WIDGET-A: error: fx-mismatch: lines.csv row 1: 100.00 x 1.10 = 110.0000, local amount is 100.00
+  WIDGET-B: error: missing-local: lines.csv row 2: local amount is empty
+  WIDGET-C: error: bad-rate: lines.csv row 3: rate must be positive
+  WIDGET-D: error: missing-foreign: lines.csv row 4: foreign amount is empty
